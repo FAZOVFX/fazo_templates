@@ -7,5 +7,12 @@
   "notes": "dizaynlar almashti xatoliklkar tuzatildi qulayroq osonroq interfeys boldi",
   "sha256": "8832d669285224baf4ec0fd2464855077b902a044b98ff341b81a221efb00d75",
   "size": 48099862
+ },
+ "app": {
+  "version": "1.3.0",
+  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/v1.3.0/FAZO_STUDIO_Setup_1.3.0.exe",
+  "notes": "Tepada menyu, Ctrl+Z, avto saqlash, kelin-kuyovni tanish, ko'z yumilgan kadrlarni tashlash.",
+  "sha256": "534c4f36dc363f043eaa95d8eef5b72ea348f16b88536868623524c99111707d",
+  "size": 118464588
  }
 }
