@@ -9,10 +9,10 @@
   "size": 48099862
  },
  "app": {
-  "version": "1.3.0",
-  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/v1.3.0/FAZO_STUDIO_Setup_1.3.0.exe",
-  "notes": "Tepada menyu, Ctrl+Z, avto saqlash, kelin-kuyovni tanish, ko'z yumilgan kadrlarni tashlash.",
-  "sha256": "534c4f36dc363f043eaa95d8eef5b72ea348f16b88536868623524c99111707d",
-  "size": 118464588
+  "version": "1.4.0",
+  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/v1.4.0/FAZO_STUDIO_Setup_1.4.0.exe",
+  "notes": "xatoliklar tuzatildi tezliklar oshirildi",
+  "sha256": "9869d61655e0b3f2e10e4d34668e9bd78935acdeb822e0609dbc9a23d4ba7ab8",
+  "size": 118552869
  }
 }
