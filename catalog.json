@@ -14,5 +14,12 @@
   "notes": "xatoliklar tuzatildi tezliklar oshirildi",
   "sha256": "9869d61655e0b3f2e10e4d34668e9bd78935acdeb822e0609dbc9a23d4ba7ab8",
   "size": 118552869
+ },
+ "album": {
+  "version": "1.1.0",
+  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/album-v1.1.0/FAZO-AI-Album-Designer-Setup-1.1.0.exe",
+  "notes": "xatoliklar tuzatildi iterfeyz yangilandi",
+  "sha256": "4e61973e651700375b6e6dcb273d86dc3d528642eebe74bd382efc645bceab7a",
+  "size": 167369961
  }
 }
