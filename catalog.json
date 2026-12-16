@@ -16,10 +16,10 @@
   "size": 118552869
  },
  "album": {
-  "version": "1.1.0",
-  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/album-v1.1.0/FAZO-AI-Album-Designer-Setup-1.1.0.exe",
-  "notes": "xatoliklar tuzatildi iterfeyz yangilandi",
-  "sha256": "4e61973e651700375b6e6dcb273d86dc3d528642eebe74bd382efc645bceab7a",
-  "size": 167369961
+  "version": "1.1.1",
+  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/album-v1.1.1/FAZO-AI-Album-Designer-Setup-1.1.1.exe",
+  "notes": "yangilanishda xatoliklar tuzatildi",
+  "sha256": "7a87c286bd2d987ac2a6bc4330bcf8d5399897006a7c981d7c462ece9656a4c4",
+  "size": 167369963
  }
 }
