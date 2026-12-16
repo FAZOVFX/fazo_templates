@@ -9,11 +9,11 @@
   "size": 48099862
  },
  "app": {
-  "version": "1.4.0",
-  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/v1.4.0/FAZO_STUDIO_Setup_1.4.0.exe",
-  "notes": "xatoliklar tuzatildi tezliklar oshirildi",
-  "sha256": "9869d61655e0b3f2e10e4d34668e9bd78935acdeb822e0609dbc9a23d4ba7ab8",
-  "size": 118552869
+  "version": "1.4.1",
+  "url": "https://github.com/FAZOVFX/fazo_templates/releases/download/v1.4.1/FAZO_STUDIO_Setup_1.4.1.exe",
+  "notes": "telegrm botga ulandi",
+  "sha256": "61bd6a923ec0006ebc326aee82384d605e8afbe34ff7e9635e088f0bf670aa80",
+  "size": 118550008
  },
  "album": {
   "version": "1.1.1",
